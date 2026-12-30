@@ -1,0 +1,23 @@
+/* Animated Live Wall — Scoped Freewall Layout Styles */
+.alw-wrapper .free-wall .brick {
+	background-color: #fff;
+	float: left;
+	cursor: default;
+	overflow: hidden;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+}
+
+.alw-wrapper .free-wall .brick .cover {
+	overflow: hidden;
+	margin: 20px;
+}
+
+.alw-wrapper .free-wall .cell {
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	position: absolute;
+	background-color: #222;
+}

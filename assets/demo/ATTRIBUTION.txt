@@ -1,0 +1,21 @@
+Animated Live Wall — Bundled Demo Preview Images Attribution
+================================================================
+These resized thumbnails (assets/demo/demo-01.jpg - demo-12.jpg) are used solely
+for the offline admin Live Preview when a gallery has no photos or feed credentials yet.
+
+Source: PxHere (https://pxhere.com/)
+License: Creative Commons Zero (CC0 1.0 Public Domain Dedication)
+         https://creativecommons.org/publicdomain/zero/1.0/
+
+- demo-01.jpg — "Spring Blossom" — https://pxhere.com/en/photo/1093740
+- demo-02.jpg — "Rocky Ocean Coast" — https://pxhere.com/en/photo/99270
+- demo-03.jpg — "Editorial Portrait" — https://pxhere.com/en/photo/1745032
+- demo-04.jpg — "Sunrise Shoreline" — https://pxhere.com/en/photo/1679886
+- demo-05.jpg — "Highland Ridge" — https://pxhere.com/en/photo/1717948
+- demo-06.jpg — "Pine Photographer" — https://pxhere.com/en/photo/14200
+- demo-07.jpg — "Desert Balloons" — https://pxhere.com/en/photo/1571887
+- demo-08.jpg — "Coastal Waves" — https://pxhere.com/en/photo/1412313
+- demo-09.jpg — "Tropical Shore" — https://pxhere.com/en/photo/628743
+- demo-10.jpg — "Quiet Beach" — https://pxhere.com/en/photo/1033649
+- demo-11.jpg — "Wilderness Sunset" — https://pxhere.com/en/photo/712348
+- demo-12.jpg — "Vintage Camper Van" — https://pxhere.com/en/photo/3713
